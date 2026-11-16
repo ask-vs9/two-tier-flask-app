@@ -21,7 +21,7 @@ services:
 
   flask-app:
     build: .
-    image: trainwithshubham/two-tier-flask-app:latest
+    image: ask09/two-tier-flask-app:latest
     container_name: flask-app
     ports:
       - "5000:5000"
